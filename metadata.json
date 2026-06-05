@@ -1,0 +1,6 @@
+{
+  "name": "BioSync Epidemiology",
+  "description": "BioSync Enterprise Clinical Epidemiology Platform for real-time diagnostic analytics, eye tracking evaluations, respiratory audio spectrums, and kinematic micro-tremor assessments.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
